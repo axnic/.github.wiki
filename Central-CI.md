@@ -43,7 +43,7 @@ Workflows, by group:
 
 | Group      | Workflows                                                                                                   |
 | ---------- | ----------------------------------------------------------------------------------------------------------- |
-| `core`     | [core.qa](core.qa), [core.review](core.review), [core.scan](core.scan), [core.deps](core.deps)  |
+| `core`     | [core.qa](core.qa), [core.review](core.review), [core.scan](core.scan)                             |
 | `issues`   | [issues.stale](issues.stale) (opt-in)                                                                    |
 | `go`       | [go.test](go.test), [go.publish](go.publish)                                                          |
 | `release`  | [release.prepare](release.prepare)                                                                       |

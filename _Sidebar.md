@@ -12,7 +12,7 @@
 
 **Workflows**
 
-*   core: [qa](core.qa) · [review](core.review) · [scan](core.scan) · [deps](core.deps)
+*   core: [qa](core.qa) · [review](core.review) · [scan](core.scan)
 *   [issues.stale](issues.stale)
 *   go: [test](go.test) · [publish](go.publish)
 *   [release.prepare](release.prepare)
