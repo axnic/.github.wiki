@@ -35,6 +35,7 @@ General:
 *   [Conventions](Conventions): file naming, house style, why callers follow `@main`, security rules,
     commit conventions.
 *   [Mise-Tasks](Mise-Tasks): the mise tasks a repository must define, and which workflow needs which.
+*   [Renovate](Renovate): the shared Renovate presets and how dependency updates are merged.
 *   [Releases](Releases): the two-stage release, recovery, verification of the artifacts.
 *   [Adding-A-Repo](Adding-A-Repo): enabling groups for a repository in Terraform, and the manual prerequisites.
 
@@ -47,7 +48,7 @@ Workflows, by group:
 | `go`       | [go.test](go.test), [go.publish](go.publish)                                                          |
 | `release`  | [release.prepare](release.prepare)                                                                       |
 | `pulumi`   | [pulumi.publish](pulumi.publish), [pulumi.codegen](pulumi.codegen) (the `pulumi` group includes `go`) |
-| `security` | [security.audit](security.audit)                                                                         |
+| `security` | [security.audit](security.audit), [security.osv](security.osv)                                        |
 | `oss`      | [oss.scorecard](oss.scorecard), [oss.welcome](oss.welcome) (opt-in, public repositories)              |
 | `e2e`      | [e2e.run](e2e.run), [e2e.sync](e2e.sync)                                                              |
 | `wiki`     | [wiki.publish](wiki.publish)                                                                             |
