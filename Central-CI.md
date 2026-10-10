@@ -41,17 +41,17 @@ General:
 
 Workflows, by group:
 
-| Group      | Workflows                                                                                                   |
-| ---------- | ----------------------------------------------------------------------------------------------------------- |
-| `core`     | [core.qa](core.qa), [core.review](core.review), [core.scan](core.scan)                             |
-| `issues`   | [issues.stale](issues.stale) (opt-in)                                                                    |
-| `go`       | [go.test](go.test), [go.publish](go.publish)                                                          |
-| `release`  | [release.prepare](release.prepare)                                                                       |
-| `pulumi`   | [pulumi.publish](pulumi.publish), [pulumi.codegen](pulumi.codegen) (the `pulumi` group includes `go`) |
-| `security` | [security.audit](security.audit), [security.osv](security.osv)                                        |
-| `oss`      | [oss.scorecard](oss.scorecard), [oss.welcome](oss.welcome) (opt-in, public repositories)              |
-| `e2e`      | [e2e.run](e2e.run), [e2e.sync](e2e.sync)                                                              |
-| `wiki`     | [wiki.publish](wiki.publish)                                                                             |
+| Group       | Workflows                                                                                                                                                           |
+| ----------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `core`      | [core.qa](core.qa), [core.review](core.review), [core.scan](core.scan)                                                                                     |
+| `issues`    | [issues.stale](issues.stale) (opt-in)                                                                                                                            |
+| `go`        | [go.test](go.test), [go.publish](go.publish)                                                                                                                  |
+| `release:*` | [release.prepare](release.prepare) plus the publish part: `release:go`, `release:nodejs`, `release:pulumi`, `release:argocd-extension` ([Releases](Releases)) |
+| `pulumi`    | [pulumi.publish](pulumi.publish), [pulumi.codegen](pulumi.codegen) (the `pulumi` group includes `go`)                                                         |
+| `security`  | [security.audit](security.audit), [security.osv](security.osv)                                                                                                |
+| `oss`       | [oss.scorecard](oss.scorecard), [oss.welcome](oss.welcome) (opt-in, public repositories)                                                                      |
+| `e2e`       | [e2e.run](e2e.run), [e2e.sync](e2e.sync)                                                                                                                      |
+| `wiki`      | [wiki.publish](wiki.publish)                                                                                                                                     |
 
 Each page documents what the workflow file declares today (inputs, secrets, permissions): the
 banner at the top of every workflow file is the reference if a page ever lags behind.
