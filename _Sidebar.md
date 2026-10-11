@@ -7,6 +7,7 @@
 *   [Conventions](Conventions)
 *   [Releases](Releases)
 *   [Mise-Tasks](Mise-Tasks)
+*   [Workflow-Groups](Workflow-Groups)
 *   [Adding-A-Repo](Adding-A-Repo)
 *   [CI-GitHub-App](CI-GitHub-App)
 

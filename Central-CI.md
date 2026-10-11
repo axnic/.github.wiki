@@ -35,6 +35,8 @@ General:
 *   [Conventions](Conventions): file naming, house style, why callers follow `@main`, security rules,
     commit conventions.
 *   [Mise-Tasks](Mise-Tasks): the mise tasks a repository must define, and which workflow needs which.
+*   [Workflow-Groups](Workflow-Groups): for each group, its callers, the mise tasks to define and what
+    each must do.
 *   [Renovate](Renovate): the shared Renovate presets and how dependency updates are merged.
 *   [Releases](Releases): the two-stage release, recovery, verification of the artifacts.
 *   [Adding-A-Repo](Adding-A-Repo): enabling groups for a repository in Terraform, and the manual prerequisites.
@@ -46,7 +48,7 @@ Workflows, by group:
 | `core`      | [core.qa](core.qa), [core.review](core.review), [core.scan](core.scan)                                                                                     |
 | `issues`    | [issues.stale](issues.stale) (opt-in)                                                                                                                            |
 | `go`        | [go.test](go.test), [go.publish](go.publish)                                                                                                                  |
-| `release:*` | [release.prepare](release.prepare) plus the publish part: `release:go`, `release:nodejs`, `release:pulumi`, `release:argocd-extension` ([Releases](Releases)) |
+| `release:*` | [release.prepare](release.prepare) plus the publish part: `release:go`, `release:npm`, `release:pulumi`, `release:argocd-extension` ([Releases](Releases)) |
 | `pulumi`    | [pulumi.publish](pulumi.publish), [pulumi.codegen](pulumi.codegen) (the `pulumi` group includes `go`)                                                         |
 | `security`  | [security.audit](security.audit), [security.osv](security.osv)                                                                                                |
 | `oss`       | [oss.scorecard](oss.scorecard), [oss.welcome](oss.welcome) (opt-in, public repositories)                                                                      |
