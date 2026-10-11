@@ -5,6 +5,7 @@
 *   [Renovate](Renovate)
 *   [Skills](Skills)
 *   [Conventions](Conventions)
+*   [Commit-Formats](Commit-Formats)
 *   [Releases](Releases)
 *   [Mise-Tasks](Mise-Tasks)
 *   [Workflow-Groups](Workflow-Groups)

@@ -15,6 +15,7 @@ For the list of projects, see the [organisation profile](https://github.com/axni
 | [Central CI](Central-CI)       | The reusable workflows shared by every repository, and how their callers are generated. |
 | [Skills](Skills)               | The agent skills (`skills/`) used across the projects, and how to use them.             |
 | [Conventions](Conventions)     | File naming, workflow house style, security rules and commit conventions.               |
+| [Commit-Formats](Commit-Formats) | The commit formats (gitsym, Conventional Commits, gitmoji) a repository can choose.     |
 | [Releases](Releases)           | The two-stage release process, recovery and verification of the artifacts.              |
 | [Mise-Tasks](Mise-Tasks)       | The mise tasks a repository must define for the central workflows.                      |
 | [Workflow-Groups](Workflow-Groups) | For each group: its callers, the mise tasks to define and what they must do.            |
